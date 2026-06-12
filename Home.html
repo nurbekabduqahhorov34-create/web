@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html class="light" lang="uz"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#81756f",
+                    "secondary-fixed-dim": "#c9c6c1",
+                    "on-secondary-container": "#666460",
+                    "on-surface-variant": "#4f4540",
+                    "primary": "#25160e",
+                    "on-tertiary-container": "#fa6732",
+                    "on-tertiary-fixed-variant": "#832600",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#382f29",
+                    "on-tertiary": "#ffffff",
+                    "surface": "#fff8f5",
+                    "secondary-fixed": "#e6e2dd",
+                    "secondary": "#605e5b",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#fbdcce",
+                    "primary-container": "#3c2a21",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#dec1b3",
+                    "on-surface": "#221a15",
+                    "background": "#fff8f5",
+                    "tertiary": "#350a00",
+                    "inverse-on-surface": "#feeee5",
+                    "surface-container-high": "#f5e5dc",
+                    "on-primary-fixed": "#281810",
+                    "on-secondary-fixed-variant": "#484743",
+                    "surface-container-low": "#fff1ea",
+                    "surface-container": "#fbebe2",
+                    "surface-dim": "#e7d7ce",
+                    "secondary-container": "#e6e2dd",
+                    "tertiary-fixed-dim": "#ffb59d",
+                    "on-primary-fixed-variant": "#574238",
+                    "on-secondary-fixed": "#1c1c19",
+                    "on-primary": "#ffffff",
+                    "tertiary-container": "#591700",
+                    "surface-bright": "#fff8f5",
+                    "outline-variant": "#d3c3bd",
+                    "surface-container-highest": "#efdfd7",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#705a4f",
+                    "surface-variant": "#efdfd7",
+                    "error-container": "#ffdad6",
+                    "primary-fixed-dim": "#dec1b3",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed": "#ffdbd0",
+                    "on-background": "#221a15",
+                    "on-primary-container": "#aa9084",
+                    "on-tertiary-fixed": "#390c00"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "section-gap": "80px",
+                    "margin-desktop": "40px",
+                    "gutter": "24px",
+                    "base": "8px",
+                    "container-max": "1200px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Playfair Display"],
+                    "label-md": ["Plus Jakarta Sans"],
+                    "price-tag": ["Plus Jakarta Sans"],
+                    "headline-sm": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "display-lg": ["56px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "price-tag": ["20px", {"lineHeight": "1.0", "fontWeight": "700"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .noise-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.03;
+            background-image: url("https://www.transparenttextures.com/patterns/p6.png");
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ambient-shadow {
+            box-shadow: 0 10px 30px -5px rgba(53, 10, 0, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-tertiary-fixed selection:text-on-tertiary-fixed">
+<div class="noise-overlay"></div>
+<header class="fixed top-0 w-full z-50 bg-surface/95 backdrop-blur-md px-margin-mobile md:px-margin-desktop h-20 flex items-center justify-between">
+<a class="flex items-center gap-2 text-on-surface-variant hover:text-primary transition-colors group" href="#">
+<span class="material-symbols-outlined transition-transform group-hover:-translate-x-1">arrow_back</span>
+<span class="font-label-md text-label-md">Menyuga qaytish</span>
+</a>
+<div class="font-display-lg text-headline-sm text-primary tracking-tighter">The Artisan Cafe</div>
+<div class="w-24"></div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative w-full h-[614px] md:h-[768px] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Avakado va nonga tayyorlangan sendvichning magazine uslubidagi tasviri." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_SLVdeclSnSixS3pJWdmiLYQ-sNyXljwtSPhGm8S6wwihRp_mZBFM8N_RWsx-mEbmhv4FM2l9WmoI_5Oo2DHEktYBV5AkUfkt3Cqsc8LUcc-q2DhU2f6Aw05I6ZpIA1bKwEwc8Pv3e86fZNfFZMwQGqfhfftHAFuYxMSbF6dPqwZ_O4TlDa4JCb54_72KPEy7S-yDWOpfvif8ISDrh_QOInPXNz0GZiU2lHbch8bJU2Xxf940fBg4DJx7hJvHxZghmi6D2GdbnziH"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full p-margin-mobile md:p-margin-desktop max-w-container-max mx-auto left-1/2 -translate-x-1/2">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<span class="inline-block px-3 py-1 mb-4 rounded-full bg-tertiary text-white font-label-md text-[12px] tracking-widest uppercase">Maxsus taom</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white">Avokado va Javdar Nonli Tost</h1>
+</div>
+<div class="flex flex-col items-start md:items-end">
+<span class="font-price-tag text-[32px] md:text-[40px] text-white">$14.50</span>
+<div class="flex gap-2 mt-2">
+<span class="bg-white/20 backdrop-blur-sm text-white px-3 py-1 rounded-full font-label-md text-[12px]">Vegetarian</span>
+<span class="bg-white/20 backdrop-blur-sm text-white px-3 py-1 rounded-full font-label-md text-[12px]">Uy ixtisosligi</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Content Grid -->
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Left Column: Story & Ingredients -->
+<div class="lg:col-span-7 space-y-12">
+<!-- Story Section -->
+<article>
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Tarixi</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                            Bizning avokadoli tostimiz shunchaki nonushta emas; bu bizning mehnatimiz mahsuli. Biz o'choqda pishirilgan 48 soat davomida achitilgan javdar nonidan foydalanamiz, u qarsildoq bo'lguncha qovuriladi. Avokado esa organik limon po'sti va mahalliy vodiyning sovuq presslangan zaytun moyi bilan qo'lda tayyorlanadi.
+                        </p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4 opacity-80">
+                            Har bir likopcha qarsildoq rediska, bir chimdim Maldon dengiz tuzi va o'zimizda tayyorlangan achchiq yog' bilan yakunlanadi, bu esa qaymoqli ta'm, kislotalilik va yoqimli achchiqlik o'rtasidagi muvozanatni yaratadi.
+                        </p>
+</article>
+<!-- Ingredients Grid -->
+<div>
+<h2 class="font-headline-sm text-headline-sm text-primary mb-6">Asosiy ingredientlar</h2>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<div class="bg-surface-container-low p-4 rounded-lg flex flex-col items-center text-center group hover:bg-surface-container transition-colors duration-300">
+<span class="material-symbols-outlined text-tertiary-container mb-2 text-[32px]">bakery_dining</span>
+<span class="font-label-md text-on-surface">48s Javdar noni</span>
+</div>
+<div class="bg-surface-container-low p-4 rounded-lg flex flex-col items-center text-center group hover:bg-surface-container transition-colors duration-300">
+<span class="material-symbols-outlined text-tertiary-container mb-2 text-[32px]">nutrition</span>
+<span class="font-label-md text-on-surface">Xass Avokadosi</span>
+</div>
+<div class="bg-surface-container-low p-4 rounded-lg flex flex-col items-center text-center group hover:bg-surface-container transition-colors duration-300">
+<span class="material-symbols-outlined text-tertiary-container mb-2 text-[32px]">egg</span>
+<span class="font-label-md text-on-surface">Pashot tuxum</span>
+</div>
+<div class="bg-surface-container-low p-4 rounded-lg flex flex-col items-center text-center group hover:bg-surface-container transition-colors duration-300">
+<span class="material-symbols-outlined text-tertiary-container mb-2 text-[32px]">spa</span>
+<span class="font-label-md text-on-surface">Mikro rediska</span>
+</div>
+<div class="bg-surface-container-low p-4 rounded-lg flex flex-col items-center text-center group hover:bg-surface-container transition-colors duration-300">
+<span class="material-symbols-outlined text-tertiary-container mb-2 text-[32px]">eco</span>
+<span class="font-label-md text-on-surface">Achchiq yog'</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Nutrition & Order -->
+<aside class="lg:col-span-5 space-y-gutter">
+<!-- Order Card -->
+<div class="bg-surface-container p-8 rounded-xl ambient-shadow border border-outline/5 sticky top-24">
+<div class="mb-8">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Buyurtma tafsilotlari</h3>
+<div class="flex items-center gap-4 mt-6">
+<div class="flex items-center bg-white border border-outline-variant rounded-full px-4 py-2">
+<button class="text-primary hover:text-on-tertiary-container transition-colors" onclick="decrement()">
+<span class="material-symbols-outlined">remove</span>
+</button>
+<input class="w-12 text-center bg-transparent border-none focus:ring-0 font-label-md" id="quantity" readonly="" type="number" value="1"/>
+<button class="text-primary hover:text-on-tertiary-container transition-colors" onclick="increment()">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<span class="font-body-md text-on-surface-variant">Qo'shimcha pashot tuxum qo'shish (+$2.50)</span>
+</div>
+</div>
+<!-- Nutrition Bento Box -->
+<div class="grid grid-cols-2 gap-3 mb-8">
+<div class="bg-surface-container-highest p-4 rounded-lg">
+<span class="block font-label-md text-[12px] text-on-surface-variant opacity-60 uppercase tracking-tighter">Kaloriya</span>
+<span class="font-price-tag text-headline-sm text-primary">420</span>
+</div>
+<div class="bg-surface-container-highest p-4 rounded-lg">
+<span class="block font-label-md text-[12px] text-on-surface-variant opacity-60 uppercase tracking-tighter">Oqsil</span>
+<span class="font-price-tag text-headline-sm text-primary">12g</span>
+</div>
+<div class="bg-surface-container-highest p-4 rounded-lg">
+<span class="block font-label-md text-[12px] text-on-surface-variant opacity-60 uppercase tracking-tighter">Uglevodlar</span>
+<span class="font-price-tag text-headline-sm text-primary">45g</span>
+</div>
+<div class="bg-surface-container-highest p-4 rounded-lg">
+<span class="block font-label-md text-[12px] text-on-surface-variant opacity-60 uppercase tracking-tighter">Yog'lar</span>
+<span class="font-price-tag text-headline-sm text-primary">24g</span>
+</div>
+</div>
+<button class="w-full bg-on-tertiary-container text-white py-4 rounded-full font-label-md text-label-md uppercase tracking-widest hover:brightness-110 active:scale-[0.98] transition-all flex items-center justify-center gap-3">
+<span class="material-symbols-outlined">shopping_basket</span>
+                            Buyurtmaga qo'shish • $14.50
+                        </button>
+<p class="text-center mt-6 font-body-md text-[12px] text-on-surface-variant opacity-60">
+                            Taxminiy tayyorlanish vaqti: 12-15 daqiqa
+                        </p>
+</div>
+<!-- Dietary Notes -->
+<div class="px-4 flex gap-4 text-on-surface-variant opacity-60">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">eco</span>
+<span class="font-label-md text-[12px]">GMOsiz</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span class="font-label-md text-[12px]">Mahalliy mahsulotlar</span>
+</div>
+</div>
+</aside>
+</div>
+</div>
+<!-- Recommendation Section -->
+<section class="bg-surface-container-low py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<h2 class="font-headline-md text-headline-md text-primary mb-8 text-center">Bilan yaxshi mos keladi</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Recommended Item 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-square overflow-hidden rounded-lg mb-4">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Kofe lattesining tasviri." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3t0LdQ0HSRCdeLzIS64Lhjwr3lpiff2vcp2yO36gaTnkRVKkBQ-tI2m43YuCFG2cycYSSHdmcjFifggQwXPyHAkym-ZWIe85-zlbR2cvBd5cm0sGplmK-OryriEhX1GsWoo50X4QKQCcMvzpCiApnrK2H6bkoKOV5LfZPskxUUfNVz10Xr6L_7Fgyu5sGaeLYL4ORKQ2wr4C1GQ-R1W1KoFmPqaT_cU3oBz6hhP3zWwtXCFwt9SU16LNuVP1YwfjPPclY8-KDeZzQ"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Flat White</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Yumshoq mikro-ko'pik, ikki hissa espresso.</p>
+<span class="block mt-2 font-price-tag text-on-tertiary-container">$4.50</span>
+</div>
+<!-- Recommended Item 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-square overflow-hidden rounded-lg mb-4">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Apelsin va zanjabilli sharbat." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPWEizJs92eX51U26QfdIK-ZonVcDWoimO7HwT-QD_0BGB_L_kKk2fQfYTvHgw5K1X14QpblFU97GpDInX4UX1JQynUS7K1P1fMO1DibGK5nvS_VK7ZAmW9AMYKQHBQG1meH5mZalp-XxW_siPK674ngnedpv6XJTM5pb4yse-2nSXPrXiQfSSSweKej_oWvjwU4_3ArcQcz0NcFhe_Fio3GA0xZoY-2YgNaDhHCzHTBOPN_O5QZgdcaC7Oi1leQXr0eTRbOVMp6jE"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Morning Glow Sharbat</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Sovuq presslangan apelsin, zanjabil va kurkuma.</p>
+<span class="block mt-2 font-price-tag text-on-tertiary-container">$7.00</span>
+</div>
+<!-- Recommended Item 3 -->
+<div class="group cursor-pointer">
+<div class="aspect-square overflow-hidden rounded-lg mb-4">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Bodomli kruassanlar." src="https://lh3.googleusercontent.com/aida-public/AB6AXuATSH-SGK0218QHrIbkJmicSspx-ee8IQfeiLdUOlyGOArMLUZ9mdGHLg_PFRbMSmMIG9ixCNGEAdP_uGgs6x9zkrP3Suw4Vz2_bWTuzntrHbfVKlwC_JQ_uHkFWay2xdo2cu-ueNE8el9FcvJ5JiXa-tM6CTwXn5nFuZdbUXKTchLZV_1fO9T7me3kU-bTB9nPO-Ylntu9p0JwFiDnoTRT_iHseThn8yYcxNQz2h7AcuRU-AdCvXDlwvXADSkKwcKcKX51fZAiqVVy"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Bodomli Kruassan</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Ikki marta pishirilgan, uyda tayyorlangan bodomli krem.</p>
+<span class="block mt-2 font-price-tag text-on-tertiary-container">$5.50</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest flex flex-col items-center py-section-gap px-margin-desktop gap-8 text-center w-full mt-section-gap max-w-full">
+<div class="font-display-lg text-headline-sm text-primary">The Artisan Cafe</div>
+<nav class="flex gap-6">
+<a class="font-body-md text-on-surface-variant hover:text-tertiary transition-colors duration-200" href="#">Biz bilan bog'laning</a>
+<a class="font-body-md text-on-surface-variant hover:text-tertiary transition-colors duration-200" href="#">Ish vaqti</a>
+<a class="font-body-md text-on-surface-variant hover:text-tertiary transition-colors duration-200" href="#">Maxfiylik siyosati</a>
+<a class="font-body-md text-on-surface-variant hover:text-tertiary transition-colors duration-200" href="#">Manzillar</a>
+</nav>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 The Artisan Cafe. Ehtiros bilan yaratilgan.</p>
+</footer>
+<script>
+        function increment() {
+            const input = document.getElementById('quantity');
+            input.value = parseInt(input.value) + 1;
+        }
+        function decrement() {
+            const input = document.getElementById('quantity');
+            if (parseInt(input.value) > 1) {
+                input.value = parseInt(input.value) - 1;
+            }
+        }
+
+        // Simple atmospheric parallax for hero
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const heroImage = document.querySelector('section img');
+            if (heroImage) {
+                heroImage.style.transform = `translateY(${scrolled * 0.4}px)`;
+            }
+        });
+    </script>
+</body></html>

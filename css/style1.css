@@ -1,0 +1,48 @@
+/* Artisanal Brew & Hearth theme overrides */
+:root {
+  color-scheme: light;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: #fff8f5;
+  color: #221a15;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  min-height: 100vh;
+  background: #fff8f5;
+  color: #221a15;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+button,
+a,
+input,
+textarea {
+  font: inherit;
+}
+.noise-bg {
+  background-image: url("https://www.transparenttextures.com/patterns/felt.png");
+  opacity: 0.03;
+  pointer-events: none;
+}
+.hero-gradient {
+  background: linear-gradient(to bottom, rgba(37, 22, 14, 0.4), rgba(37, 22, 14, 0.8));
+}
+.custom-shadow {
+  box-shadow: 0 10px 30px -5px rgba(53, 10, 0, 0.12);
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid rgba(53, 10, 0, 0.18);
+  outline-offset: 3px;
+}
+@media (max-width: 768px) {
+  .px-margin-desktop,
+  .px-margin-mobile {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
